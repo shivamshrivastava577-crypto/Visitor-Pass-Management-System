@@ -1,0 +1,270 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Arial;
+
+    background:#050816;
+
+    color:white;
+}
+
+.container{
+
+    display:flex;
+
+    min-height:100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+
+    width:260px;
+
+    background:#0b1120;
+
+    padding:30px 20px;
+
+    border-right:1px solid rgba(255,255,255,0.1);
+}
+
+.logo h1{
+
+    color:#7c3aed;
+
+    font-size:40px;
+}
+
+.logo p{
+
+    color:#94a3b8;
+
+    margin-top:5px;
+
+    margin-bottom:50px;
+}
+
+/* MENU */
+
+.menu a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:15px;
+
+    border-radius:12px;
+
+    margin-bottom:15px;
+
+    transition:0.3s;
+}
+
+.menu a:hover{
+
+    background:linear-gradient(
+        to right,
+        #2563eb,
+        #9333ea
+    );
+
+    transform:translateX(5px);
+}
+
+.active{
+
+    background:linear-gradient(
+        to right,
+        #2563eb,
+        #9333ea
+    );
+}
+
+/* MAIN */
+
+.main{
+
+    flex:1;
+
+    padding:30px;
+}
+
+/* TOPBAR */
+
+.topbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:40px;
+}
+
+.topbar input{
+
+    width:350px;
+
+    height:50px;
+
+    background:#111827;
+
+    border:none;
+
+    border-radius:12px;
+
+    padding-left:20px;
+
+    color:white;
+}
+
+.admin{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+}
+
+.admin img{
+
+    width:50px;
+    height:50px;
+
+    border-radius:50%;
+}
+
+/* WELCOME */
+
+.welcome h1{
+
+    font-size:40px;
+
+    margin-bottom:10px;
+}
+
+.welcome p{
+
+    color:#94a3b8;
+
+    margin-bottom:40px;
+}
+
+/* CARDS */
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:20px;
+}
+
+.card{
+
+    background:#111827;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    transition:0.3s;
+
+    border:1px solid rgba(255,255,255,0.1);
+}
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 0 25px rgba(124,58,237,0.5);
+}
+
+.card i{
+
+    font-size:35px;
+
+    margin-bottom:20px;
+
+    color:#7c3aed;
+}
+
+.card h2{
+
+    font-size:35px;
+
+    margin-bottom:10px;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(
+        135deg,
+        #0f172a,
+        #1e3a8a,
+        #2563eb
+    );
+}
+
+.pass-card{
+    width:450px;
+    background:rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:25px;
+
+    padding:30px;
+
+    text-align:center;
+
+    color:white;
+
+    box-shadow:0 0 25px rgba(0,0,0,.4);
+}
+
+.profile-img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    margin:20px 0;
+}
+
+.top-section h2{
+    color:#60a5fa;
+}
+
+.pass-body p{
+    margin:10px 0;
+}
+
+.btn{
+    margin-top:15px;
+}

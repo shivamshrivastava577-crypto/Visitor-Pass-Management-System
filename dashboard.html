@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VPMS Dashboard</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- SIDEBAR -->
+
+        <div class="sidebar">
+
+            <div class="logo">
+
+                <h1>VPMS</h1>
+
+                <p>Visitor Pass System</p>
+
+            </div>
+
+            <div class="menu">
+
+                <a href="#">
+                    <i class="fa-solid fa-house"></i>
+                    Dashboard
+                </a>
+
+                <a href="addvisitor.html">
+                    <i class="fa-solid fa-user-plus"></i>
+                    Add visitors
+                </a>
+
+               <a href="visitors.html">
+                     <i class="fa-solid fa-users"></i>
+                   Visitors
+</a>
+
+<a href="pass.html">
+    <i class="fa-solid fa-id-card"></i>
+    Pass
+</a>
+
+                <!-- <a href="reports.html">
+    <i class="fa-solid fa-chart-line"></i>
+    Reports
+</a> -->
+
+<a href="settings.html">
+    <i class="fa-solid fa-gear"></i>
+    Settings
+</a>
+              
+            </div>
+
+        </div>
+
+        <!-- MAIN -->
+
+        <div class="main-content">
+
+            <!-- TOP -->
+
+            <div class="topbar">
+
+                <input type="text" placeholder="Search visitor...">
+
+                <div class="admin">
+
+                    <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"> 
+
+                    <div>
+                        <h3>Admin</h3>
+                        <p>Administrator</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- WELCOME -->
+
+            <div class="welcome">
+
+                <h1>Welcome Back, Admin 👋</h1>
+
+                <p>Manage all visitors easily.</p>
+
+            </div>
+
+            <!-- CARDS -->
+
+            <div class="cards">
+
+                <div class="card">
+
+                    <i class="fa-solid fa-users"></i>
+
+                    <h2>125</h2>
+
+                    <p>Total Visitors</p>
+
+                </div>
+
+                <div class="card">
+
+                    <i class="fa-solid fa-user-check"></i>
+
+                    <h2>85</h2>
+
+                    <p>Checked In</p>
+
+                </div>
+
+                <div class="card">
+
+                    <i class="fa-solid fa-user-xmark"></i>
+
+                    <h2>40</h2>
+
+                    <p>Checked Out</p>
+
+                </div>
+
+                <div class="card">
+
+                    <i class="fa-solid fa-calendar"></i>
+
+                    <h2>25</h2>
+
+                    <p>Today's Visitors</p>
+
+                </div>
+
+            </div>
+
+            <!-- TABLE -->
+
+            <div class="table-box">
+
+                <h2>Recent Visitors</h2>
+
+                <table>
+
+                    <tr>
+                        <th>Name</th>
+                        <th>Purpose</th>
+                        <th>Status</th>
+                    </tr>
+
+                    <tr>
+                        <td>Shivam</td>
+                        <td>Meeting</td>
+                        <td>
+                            <span class="status">
+                                Checked In
+                            </span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Rahul</td>
+                        <td>Interview</td>
+                        <td>
+                            <span class="status">
+                                Checked Out
+                            </span>
+                        </td>
+                    </tr>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Visitors</title>
+
+<link rel="stylesheet" href="visitors.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+
+    <div class="sidebar">
+
+        <h1 class="logo">VPMS</h1>
+        <p class="logo-text">Visitor Pass System</p>
+
+        <ul>
+
+            <li>
+                <a href="dashboard.html">
+                    <i class="fa-solid fa-house"></i>
+                    Dashboard
+                </a>
+            </li>
+
+            <li>
+                <a href="addvisitor.html">
+                    <i class="fa-solid fa-user-plus"></i>
+                    Add Visitor
+                </a>
+            </li>
+
+            <li>
+                <a href="visitors.html" class="active">
+                    <i class="fa-solid fa-users"></i>
+                    Visitors
+                </a>
+            </li>
+
+            <li>
+                <a href="pass.html">
+                    <i class="fa-solid fa-id-card"></i>
+                    Pass
+                </a>
+            </li>
+
+            <li>
+                <a href="reports.html">
+                    <i class="fa-solid fa-chart-line"></i>
+                    Reports
+                </a>
+            </li>
+
+            <li>
+                <a href="settings.html">
+                    <i class="fa-solid fa-gear"></i>
+                    Settings
+                </a>
+            </li>
+
+        </ul>
+
+    </div>
+
+    <!-- MAIN -->
+
+    <div class="main-content">
+
+        <input
+        type="text"
+        class="search-box"
+        placeholder="Search Visitor...">
+
+        <h1 class="page-title">
+            Visitor Records
+        </h1>
+
+        <!-- STATS -->
+
+        <div class="stats">
+
+            <div class="stat-card">
+                <h2>125</h2>
+                <p>Total Visitors</p>
+            </div>
+
+            <div class="stat-card">
+                <h2>85</h2>
+                <p>Checked In</p>
+            </div>
+
+            <div class="stat-card">
+                <h2>40</h2>
+                <p>Checked Out</p>
+            </div>
+
+        </div>
+
+        <!-- TABLE -->
+
+        <div class="table-card">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Purpose</th>
+                        <th>Status</th>
+                        <th>Pass</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>101</td>
+                        <td>Shivam</td>
+                        <td>Meeting</td>
+
+                        <td>
+                            <span class="status">
+                                Checked In
+                            </span>
+                        </td>
+
+                        <td>
+                            <a href="pass.html">
+                                <button class="view-btn">
+                                    View Pass
+                                </button>
+                            </a>
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
