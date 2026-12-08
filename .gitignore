@@ -1,0 +1,15 @@
+
+# Python virtual environments
+**/venv/
+**/.venv/
+**/vpms_env/
+
+# Python cache
+**/__pycache__/
+*.pyc
+
+# Secret configuration
+**/.env
+
+# Editor files
+.vscode/
